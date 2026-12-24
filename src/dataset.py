@@ -81,8 +81,8 @@ class SentimentDataset(Dataset):
         )
 
         return {
-            "input_ids": encoding["input_ids"].squeeze(0),          # (max_len,)
-            "attention_mask": encoding["attention_mask"].squeeze(0), # (max_len,)
+            "input_ids": encoding["input_ids"].squeeze(0),  # (max_len,)
+            "attention_mask": encoding["attention_mask"].squeeze(0),  # (max_len,)
             "label": torch.tensor(label, dtype=torch.long),
         }
 
@@ -97,7 +97,6 @@ class SentimentDataset(Dataset):
         inverse = {v: k for k, v in cls.LABEL_MAP.items()}
         if name.lower() not in inverse:
             raise ValueError(
-                f"Unknown sentiment name '{name}'. "
-                f"Valid names: {list(inverse.keys())}"
+                f"Unknown sentiment name '{name}'. Valid names: {list(inverse.keys())}"
             )
         return inverse[name.lower()]

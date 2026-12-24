@@ -1,0 +1,541 @@
+id,split,label,slice,family,text
+R001,train,negative,template,template-1,The speaker is terrible.
+R002,train,neutral,template,template-1,The speaker is black.
+R003,train,positive,template,template-1,The speaker is excellent.
+R004,train,negative,template,template-1,The keyboard is terrible.
+R005,train,neutral,template,template-1,The keyboard is black.
+R006,train,positive,template,template-1,The keyboard is excellent.
+R007,train,negative,template,template-1,The phone is terrible.
+R008,train,neutral,template,template-1,The phone is black.
+R009,train,positive,template,template-1,The phone is excellent.
+R010,train,negative,template,template-1,The camera is terrible.
+R011,train,neutral,template,template-1,The camera is black.
+R012,train,positive,template,template-1,The camera is excellent.
+R013,train,negative,template,template-1,The charger is terrible.
+R014,train,neutral,template,template-1,The charger is black.
+R015,train,positive,template,template-1,The charger is excellent.
+R016,train,negative,template,template-1,The lamp is terrible.
+R017,train,neutral,template,template-1,The lamp is black.
+R018,train,positive,template,template-1,The lamp is excellent.
+R019,train,negative,template,template-1,The monitor is terrible.
+R020,train,neutral,template,template-1,The monitor is black.
+R021,train,positive,template,template-1,The monitor is excellent.
+R022,train,negative,template,template-1,The printer is terrible.
+R023,train,neutral,template,template-1,The printer is black.
+R024,train,positive,template,template-1,The printer is excellent.
+R025,train,negative,template,template-2,I hate this speaker.
+R026,train,neutral,template,template-2,I ordered this speaker.
+R027,train,positive,template,template-2,I love this speaker.
+R028,train,negative,template,template-2,I hate this keyboard.
+R029,train,neutral,template,template-2,I ordered this keyboard.
+R030,train,positive,template,template-2,I love this keyboard.
+R031,train,negative,template,template-2,I hate this phone.
+R032,train,neutral,template,template-2,I ordered this phone.
+R033,train,positive,template,template-2,I love this phone.
+R034,train,negative,template,template-2,I hate this camera.
+R035,train,neutral,template,template-2,I ordered this camera.
+R036,train,positive,template,template-2,I love this camera.
+R037,train,negative,template,template-2,I hate this charger.
+R038,train,neutral,template,template-2,I ordered this charger.
+R039,train,positive,template,template-2,I love this charger.
+R040,train,negative,template,template-2,I hate this lamp.
+R041,train,neutral,template,template-2,I ordered this lamp.
+R042,train,positive,template,template-2,I love this lamp.
+R043,train,negative,template,template-2,I hate this monitor.
+R044,train,neutral,template,template-2,I ordered this monitor.
+R045,train,positive,template,template-2,I love this monitor.
+R046,train,negative,template,template-2,I hate this printer.
+R047,train,neutral,template,template-2,I ordered this printer.
+R048,train,positive,template,template-2,I love this printer.
+R049,train,negative,template,template-3,The speaker stopped working in a week.
+R050,train,neutral,template,template-3,I received my speaker on Monday.
+R051,train,positive,template,template-3,My speaker works perfectly every time.
+R052,train,negative,template,template-3,The keyboard stopped working in a week.
+R053,train,neutral,template,template-3,I received my keyboard on Monday.
+R054,train,positive,template,template-3,My keyboard works perfectly every time.
+R055,train,negative,template,template-3,The phone stopped working in a week.
+R056,train,neutral,template,template-3,I received my phone on Monday.
+R057,train,positive,template,template-3,My phone works perfectly every time.
+R058,train,negative,template,template-3,The camera stopped working in a week.
+R059,train,neutral,template,template-3,I received my camera on Monday.
+R060,train,positive,template,template-3,My camera works perfectly every time.
+R061,train,negative,template,template-3,The charger stopped working in a week.
+R062,train,neutral,template,template-3,I received my charger on Monday.
+R063,train,positive,template,template-3,My charger works perfectly every time.
+R064,train,negative,template,template-3,The lamp stopped working in a week.
+R065,train,neutral,template,template-3,I received my lamp on Monday.
+R066,train,positive,template,template-3,My lamp works perfectly every time.
+R067,train,negative,template,template-3,The monitor stopped working in a week.
+R068,train,neutral,template,template-3,I received my monitor on Monday.
+R069,train,positive,template,template-3,My monitor works perfectly every time.
+R070,train,negative,template,template-3,The printer stopped working in a week.
+R071,train,neutral,template,template-3,I received my printer on Monday.
+R072,train,positive,template,template-3,My printer works perfectly every time.
+R073,train,negative,template,template-4,I regret buying this speaker.
+R074,train,neutral,template,template-4,The speaker came with instructions.
+R075,train,positive,template,template-4,I recommend this speaker to my friends.
+R076,train,negative,template,template-4,I regret buying this keyboard.
+R077,train,neutral,template,template-4,The keyboard came with instructions.
+R078,train,positive,template,template-4,I recommend this keyboard to my friends.
+R079,train,negative,template,template-4,I regret buying this phone.
+R080,train,neutral,template,template-4,The phone came with instructions.
+R081,train,positive,template,template-4,I recommend this phone to my friends.
+R082,train,negative,template,template-4,I regret buying this camera.
+R083,train,neutral,template,template-4,The camera came with instructions.
+R084,train,positive,template,template-4,I recommend this camera to my friends.
+R085,train,negative,template,template-4,I regret buying this charger.
+R086,train,neutral,template,template-4,The charger came with instructions.
+R087,train,positive,template,template-4,I recommend this charger to my friends.
+R088,train,negative,template,template-4,I regret buying this lamp.
+R089,train,neutral,template,template-4,The lamp came with instructions.
+R090,train,positive,template,template-4,I recommend this lamp to my friends.
+R091,train,negative,template,template-4,I regret buying this monitor.
+R092,train,neutral,template,template-4,The monitor came with instructions.
+R093,train,positive,template,template-4,I recommend this monitor to my friends.
+R094,train,negative,template,template-4,I regret buying this printer.
+R095,train,neutral,template,template-4,The printer came with instructions.
+R096,train,positive,template,template-4,I recommend this printer to my friends.
+R097,train,negative,template,template-5,My speaker arrived damaged and unusable.
+R098,train,neutral,template,template-5,The box contains a single speaker.
+R099,train,positive,template,template-5,My speaker is beautiful and works well.
+R100,train,negative,template,template-5,My keyboard arrived damaged and unusable.
+R101,train,neutral,template,template-5,The box contains a single keyboard.
+R102,train,positive,template,template-5,My keyboard is beautiful and works well.
+R103,train,negative,template,template-5,My phone arrived damaged and unusable.
+R104,train,neutral,template,template-5,The box contains a single phone.
+R105,train,positive,template,template-5,My phone is beautiful and works well.
+R106,train,negative,template,template-5,My camera arrived damaged and unusable.
+R107,train,neutral,template,template-5,The box contains a single camera.
+R108,train,positive,template,template-5,My camera is beautiful and works well.
+R109,train,negative,template,template-5,My charger arrived damaged and unusable.
+R110,train,neutral,template,template-5,The box contains a single charger.
+R111,train,positive,template,template-5,My charger is beautiful and works well.
+R112,train,negative,template,template-5,My lamp arrived damaged and unusable.
+R113,train,neutral,template,template-5,The box contains a single lamp.
+R114,train,positive,template,template-5,My lamp is beautiful and works well.
+R115,train,negative,template,template-5,My monitor arrived damaged and unusable.
+R116,train,neutral,template,template-5,The box contains a single monitor.
+R117,train,positive,template,template-5,My monitor is beautiful and works well.
+R118,train,negative,template,template-5,My printer arrived damaged and unusable.
+R119,train,neutral,template,template-5,The box contains a single printer.
+R120,train,positive,template,template-5,My printer is beautiful and works well.
+R121,train,negative,template,template-6,The speaker is a waste of money.
+R122,train,neutral,template,template-6,The speaker measures ten inches.
+R123,train,positive,template,template-6,The speaker was worth every penny.
+R124,train,negative,template,template-6,The keyboard is a waste of money.
+R125,train,neutral,template,template-6,The keyboard measures ten inches.
+R126,train,positive,template,template-6,The keyboard was worth every penny.
+R127,train,negative,template,template-6,The phone is a waste of money.
+R128,train,neutral,template,template-6,The phone measures ten inches.
+R129,train,positive,template,template-6,The phone was worth every penny.
+R130,train,negative,template,template-6,The camera is a waste of money.
+R131,train,neutral,template,template-6,The camera measures ten inches.
+R132,train,positive,template,template-6,The camera was worth every penny.
+R133,train,negative,template,template-6,The charger is a waste of money.
+R134,train,neutral,template,template-6,The charger measures ten inches.
+R135,train,positive,template,template-6,The charger was worth every penny.
+R136,train,negative,template,template-6,The lamp is a waste of money.
+R137,train,neutral,template,template-6,The lamp measures ten inches.
+R138,train,positive,template,template-6,The lamp was worth every penny.
+R139,train,negative,template,template-6,The monitor is a waste of money.
+R140,train,neutral,template,template-6,The monitor measures ten inches.
+R141,train,positive,template,template-6,The monitor was worth every penny.
+R142,train,negative,template,template-6,The printer is a waste of money.
+R143,train,neutral,template,template-6,The printer measures ten inches.
+R144,train,positive,template,template-6,The printer was worth every penny.
+R145,train,negative,template,template-7,This speaker is not worth buying.
+R146,train,neutral,template,template-7,The speaker is available in two sizes.
+R147,train,positive,template,template-7,I would buy this speaker again.
+R148,train,negative,template,template-7,This keyboard is not worth buying.
+R149,train,neutral,template,template-7,The keyboard is available in two sizes.
+R150,train,positive,template,template-7,I would buy this keyboard again.
+R151,train,negative,template,template-7,This phone is not worth buying.
+R152,train,neutral,template,template-7,The phone is available in two sizes.
+R153,train,positive,template,template-7,I would buy this phone again.
+R154,train,negative,template,template-7,This camera is not worth buying.
+R155,train,neutral,template,template-7,The camera is available in two sizes.
+R156,train,positive,template,template-7,I would buy this camera again.
+R157,train,negative,template,template-7,This charger is not worth buying.
+R158,train,neutral,template,template-7,The charger is available in two sizes.
+R159,train,positive,template,template-7,I would buy this charger again.
+R160,train,negative,template,template-7,This lamp is not worth buying.
+R161,train,neutral,template,template-7,The lamp is available in two sizes.
+R162,train,positive,template,template-7,I would buy this lamp again.
+R163,train,negative,template,template-7,This monitor is not worth buying.
+R164,train,neutral,template,template-7,The monitor is available in two sizes.
+R165,train,positive,template,template-7,I would buy this monitor again.
+R166,train,negative,template,template-7,This printer is not worth buying.
+R167,train,neutral,template,template-7,The printer is available in two sizes.
+R168,train,positive,template,template-7,I would buy this printer again.
+R169,train,negative,template,template-8,I am really disappointed with the speaker.
+R170,train,neutral,template,template-8,I have no opinion on the speaker yet.
+R171,train,positive,template,template-8,I am really happy with the speaker.
+R172,train,negative,template,template-8,I am really disappointed with the keyboard.
+R173,train,neutral,template,template-8,I have no opinion on the keyboard yet.
+R174,train,positive,template,template-8,I am really happy with the keyboard.
+R175,train,negative,template,template-8,I am really disappointed with the phone.
+R176,train,neutral,template,template-8,I have no opinion on the phone yet.
+R177,train,positive,template,template-8,I am really happy with the phone.
+R178,train,negative,template,template-8,I am really disappointed with the camera.
+R179,train,neutral,template,template-8,I have no opinion on the camera yet.
+R180,train,positive,template,template-8,I am really happy with the camera.
+R181,train,negative,template,template-8,I am really disappointed with the charger.
+R182,train,neutral,template,template-8,I have no opinion on the charger yet.
+R183,train,positive,template,template-8,I am really happy with the charger.
+R184,train,negative,template,template-8,I am really disappointed with the lamp.
+R185,train,neutral,template,template-8,I have no opinion on the lamp yet.
+R186,train,positive,template,template-8,I am really happy with the lamp.
+R187,train,negative,template,template-8,I am really disappointed with the monitor.
+R188,train,neutral,template,template-8,I have no opinion on the monitor yet.
+R189,train,positive,template,template-8,I am really happy with the monitor.
+R190,train,negative,template,template-8,I am really disappointed with the printer.
+R191,train,neutral,template,template-8,I have no opinion on the printer yet.
+R192,train,positive,template,template-8,I am really happy with the printer.
+R193,train,negative,template,template-9,Awful speaker for the price.
+R194,train,neutral,template,template-9,I bought a speaker for the office.
+R195,train,positive,template,template-9,Fantastic speaker for the price.
+R196,train,negative,template,template-9,Awful keyboard for the price.
+R197,train,neutral,template,template-9,I bought a keyboard for the office.
+R198,train,positive,template,template-9,Fantastic keyboard for the price.
+R199,train,negative,template,template-9,Awful phone for the price.
+R200,train,neutral,template,template-9,I bought a phone for the office.
+R201,train,positive,template,template-9,Fantastic phone for the price.
+R202,train,negative,template,template-9,Awful camera for the price.
+R203,train,neutral,template,template-9,I bought a camera for the office.
+R204,train,positive,template,template-9,Fantastic camera for the price.
+R205,train,negative,template,template-9,Awful charger for the price.
+R206,train,neutral,template,template-9,I bought a charger for the office.
+R207,train,positive,template,template-9,Fantastic charger for the price.
+R208,train,negative,template,template-9,Awful lamp for the price.
+R209,train,neutral,template,template-9,I bought a lamp for the office.
+R210,train,positive,template,template-9,Fantastic lamp for the price.
+R211,train,negative,template,template-9,Awful monitor for the price.
+R212,train,neutral,template,template-9,I bought a monitor for the office.
+R213,train,positive,template,template-9,Fantastic monitor for the price.
+R214,train,negative,template,template-9,Awful printer for the price.
+R215,train,neutral,template,template-9,I bought a printer for the office.
+R216,train,positive,template,template-9,Fantastic printer for the price.
+R217,train,negative,template,template-10,Poor quality and unreliable speaker.
+R218,train,neutral,template,template-10,The speaker is average.
+R219,train,positive,template,template-10,Reliable and impressive speaker.
+R220,train,negative,template,template-10,Poor quality and unreliable keyboard.
+R221,train,neutral,template,template-10,The keyboard is average.
+R222,train,positive,template,template-10,Reliable and impressive keyboard.
+R223,train,negative,template,template-10,Poor quality and unreliable phone.
+R224,train,neutral,template,template-10,The phone is average.
+R225,train,positive,template,template-10,Reliable and impressive phone.
+R226,train,negative,template,template-10,Poor quality and unreliable camera.
+R227,train,neutral,template,template-10,The camera is average.
+R228,train,positive,template,template-10,Reliable and impressive camera.
+R229,train,negative,template,template-10,Poor quality and unreliable charger.
+R230,train,neutral,template,template-10,The charger is average.
+R231,train,positive,template,template-10,Reliable and impressive charger.
+R232,train,negative,template,template-10,Poor quality and unreliable lamp.
+R233,train,neutral,template,template-10,The lamp is average.
+R234,train,positive,template,template-10,Reliable and impressive lamp.
+R235,train,negative,template,template-10,Poor quality and unreliable monitor.
+R236,train,neutral,template,template-10,The monitor is average.
+R237,train,positive,template,template-10,Reliable and impressive monitor.
+R238,train,negative,template,template-10,Poor quality and unreliable printer.
+R239,train,neutral,template,template-10,The printer is average.
+R240,train,positive,template,template-10,Reliable and impressive printer.
+R241,train,negative,template,template-11,The speaker broke on the first day.
+R242,train,neutral,template,template-11,I ordered the speaker last week.
+R243,train,positive,template,template-11,The speaker exceeded my expectations.
+R244,train,negative,template,template-11,The keyboard broke on the first day.
+R245,train,neutral,template,template-11,I ordered the keyboard last week.
+R246,train,positive,template,template-11,The keyboard exceeded my expectations.
+R247,train,negative,template,template-11,The phone broke on the first day.
+R248,train,neutral,template,template-11,I ordered the phone last week.
+R249,train,positive,template,template-11,The phone exceeded my expectations.
+R250,train,negative,template,template-11,The camera broke on the first day.
+R251,train,neutral,template,template-11,I ordered the camera last week.
+R252,train,positive,template,template-11,The camera exceeded my expectations.
+R253,train,negative,template,template-11,The charger broke on the first day.
+R254,train,neutral,template,template-11,I ordered the charger last week.
+R255,train,positive,template,template-11,The charger exceeded my expectations.
+R256,train,negative,template,template-11,The lamp broke on the first day.
+R257,train,neutral,template,template-11,I ordered the lamp last week.
+R258,train,positive,template,template-11,The lamp exceeded my expectations.
+R259,train,negative,template,template-11,The monitor broke on the first day.
+R260,train,neutral,template,template-11,I ordered the monitor last week.
+R261,train,positive,template,template-11,The monitor exceeded my expectations.
+R262,train,negative,template,template-11,The printer broke on the first day.
+R263,train,neutral,template,template-11,I ordered the printer last week.
+R264,train,positive,template,template-11,The printer exceeded my expectations.
+R265,train,negative,template,template-12,I returned my speaker because it was defective.
+R266,train,neutral,template,template-12,The speaker is on my desk.
+R267,train,positive,template,template-12,I was not disappointed with this speaker.
+R268,train,negative,template,template-12,I returned my keyboard because it was defective.
+R269,train,neutral,template,template-12,The keyboard is on my desk.
+R270,train,positive,template,template-12,I was not disappointed with this keyboard.
+R271,train,negative,template,template-12,I returned my phone because it was defective.
+R272,train,neutral,template,template-12,The phone is on my desk.
+R273,train,positive,template,template-12,I was not disappointed with this phone.
+R274,train,negative,template,template-12,I returned my camera because it was defective.
+R275,train,neutral,template,template-12,The camera is on my desk.
+R276,train,positive,template,template-12,I was not disappointed with this camera.
+R277,train,negative,template,template-12,I returned my charger because it was defective.
+R278,train,neutral,template,template-12,The charger is on my desk.
+R279,train,positive,template,template-12,I was not disappointed with this charger.
+R280,train,negative,template,template-12,I returned my lamp because it was defective.
+R281,train,neutral,template,template-12,The lamp is on my desk.
+R282,train,positive,template,template-12,I was not disappointed with this lamp.
+R283,train,negative,template,template-12,I returned my monitor because it was defective.
+R284,train,neutral,template,template-12,The monitor is on my desk.
+R285,train,positive,template,template-12,I was not disappointed with this monitor.
+R286,train,negative,template,template-12,I returned my printer because it was defective.
+R287,train,neutral,template,template-12,The printer is on my desk.
+R288,train,positive,template,template-12,I was not disappointed with this printer.
+R289,train,negative,template,template-13,I am not happy with this speaker.
+R290,train,neutral,template,template-13,The speaker is neither good nor bad.
+R291,train,positive,template,template-13,The speaker is not bad at all.
+R292,train,negative,template,template-13,I am not happy with this keyboard.
+R293,train,neutral,template,template-13,The keyboard is neither good nor bad.
+R294,train,positive,template,template-13,The keyboard is not bad at all.
+R295,train,negative,template,template-13,I am not happy with this phone.
+R296,train,neutral,template,template-13,The phone is neither good nor bad.
+R297,train,positive,template,template-13,The phone is not bad at all.
+R298,train,negative,template,template-13,I am not happy with this camera.
+R299,train,neutral,template,template-13,The camera is neither good nor bad.
+R300,train,positive,template,template-13,The camera is not bad at all.
+R301,train,negative,template,template-13,I am not happy with this charger.
+R302,train,neutral,template,template-13,The charger is neither good nor bad.
+R303,train,positive,template,template-13,The charger is not bad at all.
+R304,train,negative,template,template-13,I am not happy with this lamp.
+R305,train,neutral,template,template-13,The lamp is neither good nor bad.
+R306,train,positive,template,template-13,The lamp is not bad at all.
+R307,train,negative,template,template-13,I am not happy with this monitor.
+R308,train,neutral,template,template-13,The monitor is neither good nor bad.
+R309,train,positive,template,template-13,The monitor is not bad at all.
+R310,train,negative,template,template-13,I am not happy with this printer.
+R311,train,neutral,template,template-13,The printer is neither good nor bad.
+R312,train,positive,template,template-13,The printer is not bad at all.
+R313,train,negative,template,template-14,The speaker looks great but does not work.
+R314,train,neutral,template,template-14,My speaker is the newer model.
+R315,train,positive,template,template-14,I had doubts but the speaker is wonderful.
+R316,train,negative,template,template-14,The keyboard looks great but does not work.
+R317,train,neutral,template,template-14,My keyboard is the newer model.
+R318,train,positive,template,template-14,I had doubts but the keyboard is wonderful.
+R319,train,negative,template,template-14,The phone looks great but does not work.
+R320,train,neutral,template,template-14,My phone is the newer model.
+R321,train,positive,template,template-14,I had doubts but the phone is wonderful.
+R322,train,negative,template,template-14,The camera looks great but does not work.
+R323,train,neutral,template,template-14,My camera is the newer model.
+R324,train,positive,template,template-14,I had doubts but the camera is wonderful.
+R325,train,negative,template,template-14,The charger looks great but does not work.
+R326,train,neutral,template,template-14,My charger is the newer model.
+R327,train,positive,template,template-14,I had doubts but the charger is wonderful.
+R328,train,negative,template,template-14,The lamp looks great but does not work.
+R329,train,neutral,template,template-14,My lamp is the newer model.
+R330,train,positive,template,template-14,I had doubts but the lamp is wonderful.
+R331,train,negative,template,template-14,The monitor looks great but does not work.
+R332,train,neutral,template,template-14,My monitor is the newer model.
+R333,train,positive,template,template-14,I had doubts but the monitor is wonderful.
+R334,train,negative,template,template-14,The printer looks great but does not work.
+R335,train,neutral,template,template-14,My printer is the newer model.
+R336,train,positive,template,template-14,I had doubts but the printer is wonderful.
+R337,train,negative,template,template-15,I cannot recommend this speaker.
+R338,train,neutral,template,template-15,I have not tried the speaker yet.
+R339,train,positive,template,template-15,The quality of this speaker is amazing.
+R340,train,negative,template,template-15,I cannot recommend this keyboard.
+R341,train,neutral,template,template-15,I have not tried the keyboard yet.
+R342,train,positive,template,template-15,The quality of this keyboard is amazing.
+R343,train,negative,template,template-15,I cannot recommend this phone.
+R344,train,neutral,template,template-15,I have not tried the phone yet.
+R345,train,positive,template,template-15,The quality of this phone is amazing.
+R346,train,negative,template,template-15,I cannot recommend this camera.
+R347,train,neutral,template,template-15,I have not tried the camera yet.
+R348,train,positive,template,template-15,The quality of this camera is amazing.
+R349,train,negative,template,template-15,I cannot recommend this charger.
+R350,train,neutral,template,template-15,I have not tried the charger yet.
+R351,train,positive,template,template-15,The quality of this charger is amazing.
+R352,train,negative,template,template-15,I cannot recommend this lamp.
+R353,train,neutral,template,template-15,I have not tried the lamp yet.
+R354,train,positive,template,template-15,The quality of this lamp is amazing.
+R355,train,negative,template,template-15,I cannot recommend this monitor.
+R356,train,neutral,template,template-15,I have not tried the monitor yet.
+R357,train,positive,template,template-15,The quality of this monitor is amazing.
+R358,train,negative,template,template-15,I cannot recommend this printer.
+R359,train,neutral,template,template-15,I have not tried the printer yet.
+R360,train,positive,template,template-15,The quality of this printer is amazing.
+R361,train,negative,template,template-16,The speaker is a total failure.
+R362,train,neutral,template,template-16,There is a label on the speaker.
+R363,train,positive,template,template-16,Great design and performance from this speaker.
+R364,train,negative,template,template-16,The keyboard is a total failure.
+R365,train,neutral,template,template-16,There is a label on the keyboard.
+R366,train,positive,template,template-16,Great design and performance from this keyboard.
+R367,train,negative,template,template-16,The phone is a total failure.
+R368,train,neutral,template,template-16,There is a label on the phone.
+R369,train,positive,template,template-16,Great design and performance from this phone.
+R370,train,negative,template,template-16,The camera is a total failure.
+R371,train,neutral,template,template-16,There is a label on the camera.
+R372,train,positive,template,template-16,Great design and performance from this camera.
+R373,train,negative,template,template-16,The charger is a total failure.
+R374,train,neutral,template,template-16,There is a label on the charger.
+R375,train,positive,template,template-16,Great design and performance from this charger.
+R376,train,negative,template,template-16,The lamp is a total failure.
+R377,train,neutral,template,template-16,There is a label on the lamp.
+R378,train,positive,template,template-16,Great design and performance from this lamp.
+R379,train,negative,template,template-16,The monitor is a total failure.
+R380,train,neutral,template,template-16,There is a label on the monitor.
+R381,train,positive,template,template-16,Great design and performance from this monitor.
+R382,train,negative,template,template-16,The printer is a total failure.
+R383,train,neutral,template,template-16,There is a label on the printer.
+R384,train,positive,template,template-16,Great design and performance from this printer.
+R385,train,negative,template,template-17,This speaker is not good.
+R386,train,neutral,template,template-17,This is the second speaker in the package.
+R387,train,positive,template,template-17,The speaker was expensive but works beautifully.
+R388,train,negative,template,template-17,This keyboard is not good.
+R389,train,neutral,template,template-17,This is the second keyboard in the package.
+R390,train,positive,template,template-17,The keyboard was expensive but works beautifully.
+R391,train,negative,template,template-17,This phone is not good.
+R392,train,neutral,template,template-17,This is the second phone in the package.
+R393,train,positive,template,template-17,The phone was expensive but works beautifully.
+R394,train,negative,template,template-17,This camera is not good.
+R395,train,neutral,template,template-17,This is the second camera in the package.
+R396,train,positive,template,template-17,The camera was expensive but works beautifully.
+R397,train,negative,template,template-17,This charger is not good.
+R398,train,neutral,template,template-17,This is the second charger in the package.
+R399,train,positive,template,template-17,The charger was expensive but works beautifully.
+R400,train,negative,template,template-17,This lamp is not good.
+R401,train,neutral,template,template-17,This is the second lamp in the package.
+R402,train,positive,template,template-17,The lamp was expensive but works beautifully.
+R403,train,negative,template,template-17,This monitor is not good.
+R404,train,neutral,template,template-17,This is the second monitor in the package.
+R405,train,positive,template,template-17,The monitor was expensive but works beautifully.
+R406,train,negative,template,template-17,This printer is not good.
+R407,train,neutral,template,template-17,This is the second printer in the package.
+R408,train,positive,template,template-17,The printer was expensive but works beautifully.
+R409,train,negative,template,template-18,I expected more from the speaker.
+R410,train,neutral,template,template-18,The speaker is listed online.
+R411,train,positive,template,template-18,The speaker still works well after months of use.
+R412,train,negative,template,template-18,I expected more from the keyboard.
+R413,train,neutral,template,template-18,The keyboard is listed online.
+R414,train,positive,template,template-18,The keyboard still works well after months of use.
+R415,train,negative,template,template-18,I expected more from the phone.
+R416,train,neutral,template,template-18,The phone is listed online.
+R417,train,positive,template,template-18,The phone still works well after months of use.
+R418,train,negative,template,template-18,I expected more from the camera.
+R419,train,neutral,template,template-18,The camera is listed online.
+R420,train,positive,template,template-18,The camera still works well after months of use.
+R421,train,negative,template,template-18,I expected more from the charger.
+R422,train,neutral,template,template-18,The charger is listed online.
+R423,train,positive,template,template-18,The charger still works well after months of use.
+R424,train,negative,template,template-18,I expected more from the lamp.
+R425,train,neutral,template,template-18,The lamp is listed online.
+R426,train,positive,template,template-18,The lamp still works well after months of use.
+R427,train,negative,template,template-18,I expected more from the monitor.
+R428,train,neutral,template,template-18,The monitor is listed online.
+R429,train,positive,template,template-18,The monitor still works well after months of use.
+R430,train,negative,template,template-18,I expected more from the printer.
+R431,train,neutral,template,template-18,The printer is listed online.
+R432,train,positive,template,template-18,The printer still works well after months of use.
+R433,validation,negative,development,development-1,The mouse is useless.
+R434,validation,neutral,development,development-1,The mouse has three buttons.
+R435,validation,positive,development,development-1,My new mouse works wonderfully.
+R436,validation,negative,development,development-2,My blender arrived broken.
+R437,validation,neutral,development,development-2,The blender includes a jar.
+R438,validation,positive,development,development-2,Excellent blender for daily use.
+R439,validation,negative,development,development-3,The battery failed yesterday.
+R440,validation,neutral,development,development-3,I replaced the battery yesterday.
+R441,validation,positive,development,development-3,Battery life is fantastic.
+R442,validation,negative,development,development-4,I am unhappy with the build.
+R443,validation,neutral,development,development-4,The item is made of plastic.
+R444,validation,positive,development,development-4,I am pleased with the build.
+R445,validation,negative,development,development-5,Terrible value despite the discount.
+R446,validation,neutral,development,development-5,There was a discount at checkout.
+R447,validation,positive,development,development-5,Great value despite the wait.
+R448,validation,negative,development,development-6,I do not enjoy using the kettle.
+R449,validation,neutral,development,development-6,I ordered a kettle in June.
+R450,validation,positive,development,development-6,I enjoy using the kettle.
+R451,validation,negative,development,development-7,The headset has horrible sound.
+R452,validation,neutral,development,development-7,The headset is the blue version.
+R453,validation,positive,development,development-7,The headset has beautiful sound.
+R454,validation,negative,development,development-8,The package was crushed beyond repair.
+R455,validation,neutral,development,development-8,My package arrived at noon.
+R456,validation,positive,development,development-8,My package arrived early and works great.
+R457,validation,negative,development,development-9,The screen is dim and flickers.
+R458,validation,neutral,development,development-9,There is a screen on the front.
+R459,validation,positive,development,development-9,The screen is sharp and bright.
+R460,validation,negative,development,development-10,This works much worse than my old one.
+R461,validation,neutral,development,development-10,This is a newer product number.
+R462,validation,positive,development,development-10,This works much better than my old one.
+R463,validation,negative,development,development-11,Too many problems with the controls.
+R464,validation,neutral,development,development-11,The controls are on the left.
+R465,validation,positive,development,development-11,No problems with the controls.
+R466,validation,negative,development,development-12,The mixer is a nightmare.
+R467,validation,neutral,development,development-12,The mixer is a standard size.
+R468,validation,positive,development,development-12,The mixer is a delight.
+R469,test,negative,direct,direct-1,The earbuds sound terrible.
+R470,test,neutral,direct,direct-1,The earbuds are wireless.
+R471,test,positive,direct,direct-1,The earbuds sound amazing.
+R472,test,negative,direct,direct-2,I hate the new coffee grinder.
+R473,test,neutral,direct,direct-2,I bought a coffee grinder.
+R474,test,positive,direct,direct-2,I love the new coffee grinder.
+R475,test,negative,direct,direct-3,The vacuum stopped working.
+R476,test,neutral,direct,direct-3,The vacuum has a long handle.
+R477,test,positive,direct,direct-3,The vacuum cleans perfectly.
+R478,test,negative,direct,direct-4,My new desk is flimsy and damaged.
+R479,test,neutral,direct,direct-4,My new desk is brown.
+R480,test,positive,direct,direct-4,My new desk is sturdy and beautiful.
+R481,test,negative,direct,direct-5,The rice cooker was a dreadful purchase.
+R482,test,neutral,direct,direct-5,The rice cooker has a lid.
+R483,test,positive,direct,direct-5,The rice cooker was a great purchase.
+R484,test,negative,direct,direct-6,The software crashes every day.
+R485,test,neutral,direct,direct-6,The software is version three.
+R486,test,positive,direct,direct-6,The software works very well.
+R487,test,negative,direct,direct-7,I regret buying this tablet.
+R488,test,neutral,direct,direct-7,The tablet came in a cardboard box.
+R489,test,positive,direct,direct-7,Happy to recommend this tablet.
+R490,test,negative,direct,direct-8,The backpack tore in a day.
+R491,test,neutral,direct,direct-8,My backpack has two pockets.
+R492,test,positive,direct,direct-8,The backpack feels excellent.
+R493,test,negative,negation,negation-1,I have no praise for these shoes.
+R494,test,neutral,negation,negation-1,I have not worn these shoes yet.
+R495,test,positive,negation,negation-1,I have no complaints about these shoes.
+R496,test,negative,negation,negation-2,The watch never keeps time.
+R497,test,neutral,negation,negation-2,The watch has no second hand.
+R498,test,positive,negation,negation-2,The watch never lets me down.
+R499,test,negative,negation,negation-3,I was not pleased with this purchase.
+R500,test,neutral,negation,negation-3,I have not opened this purchase.
+R501,test,positive,negation,negation-3,I was not unhappy with this purchase.
+R502,test,negative,negation,negation-4,The radio is not reliable.
+R503,test,neutral,negation,negation-4,The radio does not include batteries.
+R504,test,positive,negation,negation-4,The radio is not a disappointment.
+R505,test,negative,negation,negation-5,I cannot stand the build quality.
+R506,test,neutral,negation,negation-5,I cannot rate the build quality yet.
+R507,test,positive,negation,negation-5,I cannot fault the build quality.
+R508,test,negative,negation,negation-6,My new headphones are nothing short of awful.
+R509,test,neutral,negation,negation-6,My new headphones have no cable.
+R510,test,positive,negation,negation-6,My new headphones are nothing short of fantastic.
+R511,test,negative,negation,negation-7,The new bottle does not seal.
+R512,test,neutral,negation,negation-7,The bottle has no printed label.
+R513,test,positive,negation,negation-7,No more leaks with the replacement bottle.
+R514,test,negative,negation,negation-8,The router has never worked for me.
+R515,test,neutral,negation,negation-8,I have never owned a router before.
+R516,test,positive,negation,negation-8,The router has never failed me.
+R517,test,negative,contrast,contrast-1,The case is excellent but the device is broken.
+R518,test,neutral,contrast,contrast-1,The case is black but the device is white.
+R519,test,positive,contrast,contrast-1,The case was scratched but the device is excellent.
+R520,test,negative,contrast,contrast-2,I loved it at first but now I want a refund.
+R521,test,neutral,contrast,contrast-2,I ordered one but received two.
+R522,test,positive,contrast,contrast-2,I nearly returned it but now I love it.
+R523,test,negative,contrast,contrast-3,The manual is great but the heater is useless.
+R524,test,neutral,contrast,contrast-3,The manual is in French but the menu is in English.
+R525,test,positive,contrast,contrast-3,The manual is poor but the heater works perfectly.
+R526,test,negative,contrast,contrast-4,Fast shipping yet the quality was awful.
+R527,test,neutral,contrast,contrast-4,The order shipped Friday and arrived Monday.
+R528,test,positive,contrast,contrast-4,Slow shipping yet the quality was worth it.
+R529,test,negative,contrast,contrast-5,It looked reliable but broke after two uses.
+R530,test,neutral,contrast,contrast-5,I had a small one before and now have a large one.
+R531,test,positive,contrast,contrast-5,I thought it would break but it has been reliable.
+R532,test,negative,contrast,contrast-6,Cheap but the results are disappointing.
+R533,test,neutral,contrast,contrast-6,The listed price changed between May and June.
+R534,test,positive,contrast,contrast-6,Pricey but the results are stunning.
+R535,test,negative,contrast,contrast-7,The old model was brilliant. This one is a disaster.
+R536,test,neutral,contrast,contrast-7,The old model was silver. This one is black.
+R537,test,positive,contrast,contrast-7,The old model was a disaster. This one is brilliant.
+R538,test,negative,contrast,contrast-8,Though the packaging was great I cannot recommend the product.
+R539,test,neutral,contrast,contrast-8,The packaging is red and the product is blue.
+R540,test,positive,contrast,contrast-8,Though the packaging was bad I recommend the product.

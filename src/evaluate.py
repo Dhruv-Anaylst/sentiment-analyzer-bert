@@ -43,21 +43,33 @@ def compute_metrics(
     metrics: dict[str, float] = {
         "accuracy": accuracy_score(y_true, y_pred),
         "precision_macro": precision_score(
-            y_true, y_pred, average="macro", zero_division=0
+            y_true,
+            y_pred,
+            labels=range(len(class_names)),
+            average="macro",
+            zero_division=0,
         ),
         "precision_weighted": precision_score(
             y_true, y_pred, average="weighted", zero_division=0
         ),
         "recall_macro": recall_score(
-            y_true, y_pred, average="macro", zero_division=0
+            y_true,
+            y_pred,
+            labels=range(len(class_names)),
+            average="macro",
+            zero_division=0,
         ),
         "recall_weighted": recall_score(
             y_true, y_pred, average="weighted", zero_division=0
         ),
-        "f1_macro": f1_score(y_true, y_pred, average="macro", zero_division=0),
-        "f1_weighted": f1_score(
-            y_true, y_pred, average="weighted", zero_division=0
+        "f1_macro": f1_score(
+            y_true,
+            y_pred,
+            labels=range(len(class_names)),
+            average="macro",
+            zero_division=0,
         ),
+        "f1_weighted": f1_score(y_true, y_pred, average="weighted", zero_division=0),
         "cohen_kappa": cohen_kappa_score(y_true, y_pred),
     }
 
@@ -86,6 +98,7 @@ def generate_classification_report(
         y_true,
         y_pred,
         target_names=class_names,
+        labels=range(len(class_names)),
         digits=4,
         zero_division=0,
     )
@@ -110,7 +123,7 @@ def generate_confusion_matrix(
     if class_names is None:
         class_names = CLASS_NAMES
 
-    cm: np.ndarray = confusion_matrix(y_true, y_pred)
+    cm: np.ndarray = confusion_matrix(y_true, y_pred, labels=range(len(class_names)))
     logger.info("Confusion matrix:\n%s", cm)
     return cm
 
@@ -134,7 +147,7 @@ def per_class_analysis(
     if class_names is None:
         class_names = CLASS_NAMES
 
-    cm = confusion_matrix(y_true, y_pred)
+    cm = confusion_matrix(y_true, y_pred, labels=range(len(class_names)))
     n_classes = len(class_names)
     results: list[dict[str, Any]] = []
 

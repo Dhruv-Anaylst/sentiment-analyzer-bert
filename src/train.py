@@ -294,18 +294,9 @@ def train_model(
         # Checkpoint best model
         if val_loss < best_val_loss:
             best_val_loss = val_loss
-            checkpoint_path = checkpoint_dir / "best_model.pt"
-            torch.save(
-                {
-                    "epoch": epoch,
-                    "model_state_dict": model.state_dict(),
-                    "optimizer_state_dict": optimizer.state_dict(),
-                    "val_loss": val_loss,
-                    "val_acc": val_acc,
-                    "val_metrics": val_metrics,
-                },
-                checkpoint_path,
-            )
+            from safetensors.torch import save_file
+
+            save_file(model.state_dict(), checkpoint_dir / "model.safetensors")
             logger.info("  ✓ Saved best model checkpoint (val_loss=%.4f)", val_loss)
 
         # Early stopping check

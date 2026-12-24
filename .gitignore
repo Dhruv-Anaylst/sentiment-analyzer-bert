@@ -16,6 +16,10 @@ data/*
 !data/.gitkeep
 reports/figures/*
 !reports/figures/.gitkeep
+!reports/figures/*.png
+.pytest_cache/
+.ruff_cache/
+*.safetensors
 
 # Virtual environments
 .env

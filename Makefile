@@ -1,18 +1,11 @@
-.PHONY: setup train predict evaluate clean
-
+.PHONY: setup train predict report test
 setup:
-	pip install --upgrade pip
-	pip install -r requirements.txt
-
+	python -m pip install -r requirements.txt
 train:
-	python train.py --epochs 3 --batch-size 16
-
+	python train.py
 predict:
-	python predict.py
-
-evaluate:
-	python -m src.evaluate
-
-clean:
-	find . -type d -name "__pycache__" -exec rm -rf {} +
-	find . -type f -name "*.pyc" -delete
+	python predict.py --text "The headphones are comfortable."
+report:
+	python -m src.report
+test:
+	python -m pytest -q

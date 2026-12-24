@@ -38,10 +38,18 @@ class SentimentClassifier(nn.Module):
         num_classes: int = 3,
         dropout_rate: float = 0.3,
         freeze_encoder_layers: int = 0,
+        config=None,
+        revision=None,
     ) -> None:
         super().__init__()
 
-        self.bert: BertModel = BertModel.from_pretrained(model_name)
+        self.bert: BertModel = (
+            BertModel(config)
+            if config is not None
+            else BertModel.from_pretrained(
+                model_name, revision=revision, use_safetensors=True
+            )
+        )
         self.dropout = nn.Dropout(p=dropout_rate)
         self.classifier = nn.Linear(self.bert.config.hidden_size, num_classes)
 
@@ -86,7 +94,9 @@ class SentimentClassifier(nn.Module):
         )
 
         # Extract [CLS] token representation (first token of last hidden state)
-        cls_output: torch.Tensor = outputs.last_hidden_state[:, 0, :]  # (batch, 768)
+        cls_output: torch.Tensor = outputs.last_hidden_state[
+            :, 0, :
+        ]  # (batch, hidden_size)
 
         # Apply dropout and linear projection
         dropped = self.dropout(cls_output)

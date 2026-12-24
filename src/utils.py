@@ -114,7 +114,7 @@ def plot_confusion_matrix(
     save_path.parent.mkdir(parents=True, exist_ok=True)
 
     if normalize:
-        cm_display = cm.astype(float) / cm.sum(axis=1, keepdims=True)
+        cm_display = cm.astype(float) / np.maximum(1, cm.sum(axis=1, keepdims=True))
         fmt = ".2%"
         title = "Confusion Matrix (Normalized)"
     else:
