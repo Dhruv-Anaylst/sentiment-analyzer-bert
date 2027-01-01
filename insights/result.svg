@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 255" width="960" height="255" role="img" aria-labelledby="t d">
+<title id="t">Which errors would a review queue catch?</title><desc id="d">Disagree 8 (20 reviews). Agree 9 (52 reviews).</desc>
+<rect width="960" height="255" rx="18" fill="#102b3f"/>
+<g font-family="Arial, DejaVu Sans, sans-serif">
+<text x="32" y="38" font-size="16" fill="#89edcc" font-weight="700" text-anchor="start">72 SYNTHETIC REVIEWS  /  BERT PREDICTION ERRORS</text>
+<text x="32" y="80" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start">Which errors would a review queue catch?</text>
+<path d="M32 101H928" stroke="#345368"/>
+<text x="32" y="137" font-size="19" fill="#f5fafc" font-weight="700" text-anchor="start">Disagree</text>
+<text x="32" y="158" font-size="15" fill="#c1d7e7" font-weight="400" text-anchor="start">20 reviews</text>
+<rect x="314" y="131" width="433" height="16" rx="4" fill="#26495e"/>
+<rect x="314.000" y="131" width="384.889" height="16" rx="3" fill="#89edcc"/>
+<path d="M314.000 126v26" stroke="#d5e5f1" stroke-width="2"/>
+<text x="927" y="146" font-size="22" fill="#89edcc" font-weight="700" text-anchor="end">8</text>
+<text x="32" y="197" font-size="19" fill="#f5fafc" font-weight="700" text-anchor="start">Agree</text>
+<text x="32" y="218" font-size="15" fill="#c1d7e7" font-weight="400" text-anchor="start">52 reviews</text>
+<rect x="314" y="191" width="433" height="16" rx="4" fill="#26495e"/>
+<rect x="314.000" y="191" width="433.000" height="16" rx="3" fill="#89edcc"/>
+<path d="M314.000 186v26" stroke="#d5e5f1" stroke-width="2"/>
+<text x="927" y="206" font-size="22" fill="#89edcc" font-weight="700" text-anchor="end">9</text>
+</g></svg>

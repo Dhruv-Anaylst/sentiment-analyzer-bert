@@ -2,13 +2,15 @@
 
 [![Test pipeline](https://github.com/Dhruv-Anaylst/sentiment-analyzer-bert/actions/workflows/ci.yml/badge.svg)](https://github.com/Dhruv-Anaylst/sentiment-analyzer-bert/actions/workflows/ci.yml)
 
-[**One-page brief (PDF)**](PROJECT-BRIEF.pdf) · [Compare error rates](reports/metrics.csv) · [Inspect the paired analysis](src/analysis.py)
+[**Interactive case**](https://dhruvagnihotri.cv/projects/#sentiment-classification) · [Test a disagreement queue](insights/) · [One-page PDF](PROJECT-BRIEF.pdf)
 
 **Does a small transformer understand “not a disappointment”?** A fine-tuned BERT model and a TF–IDF logistic regression baseline classify the same 72 short product reviews. Every example is synthetic. The data and per-review scores are included so readers can inspect each mistake.
 
 [Data and methodology](docs/STUDY.md) · [Review text](examples/reviews.csv) · [Predictions](reports/predictions.csv) · [Metric table](reports/metrics.csv) · [Tests](tests/)
 
 ![Confusion matrices comparing 49 correct predictions for TF–IDF with 55 for BERT](reports/figures/confusion.png)
+
+[Inspect the paired analysis](src/analysis.py)
 
 ## Six more correct answers hide a trade-off
 

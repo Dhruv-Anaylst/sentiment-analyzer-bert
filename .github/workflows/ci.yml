@@ -38,3 +38,7 @@ jobs:
           git diff --exit-code -- examples/reviews.csv
           python -m pytest -q
           python -m src.report
+      - name: Verify the follow-up analysis and published chart
+        run: |
+          python -m unittest insights.test_review
+          python -m insights.review --check
